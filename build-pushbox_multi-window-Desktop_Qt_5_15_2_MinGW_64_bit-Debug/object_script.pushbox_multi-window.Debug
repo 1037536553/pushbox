@@ -1,0 +1,15 @@
+debug/chooselevel.o
+debug/choosemap.o
+debug/game.o
+debug/gamefailure.o
+debug/helpwindow.o
+debug/main.o
+debug/mainmenu.o
+debug/winwindow.o
+debug/qrc_pic.o
+debug/moc_chooselevel.o
+debug/moc_game.o
+debug/moc_gamefailure.o
+debug/moc_helpwindow.o
+debug/moc_mainmenu.o
+debug/moc_winwindow.o

@@ -1,0 +1,15 @@
+release/chooselevel.o
+release/choosemap.o
+release/game.o
+release/gamefailure.o
+release/helpwindow.o
+release/main.o
+release/mainmenu.o
+release/winwindow.o
+release/qrc_pic.o
+release/moc_chooselevel.o
+release/moc_game.o
+release/moc_gamefailure.o
+release/moc_helpwindow.o
+release/moc_mainmenu.o
+release/moc_winwindow.o
